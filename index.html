@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+            background-color: black;
+        }
+        .container{
+            display: flex;
+            background-color: rgb(243, 242, 242);
+            width: 1400px;
+            height: 676px;
+            margin-left: 70px;
+            margin-right: 50px;
+            justify-content: space-between;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 0;
+        }
+        .header{
+            display: flex;
+            flex-direction: row;
+            height: 70px;
+        }
+        .leftheader{
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            margin-left: 80px;
+            height: 50px;
+        }
+        .img1{
+            width: 50px;
+            height: 50px;
+            margin-top: 30px;
+        }
+        .flashcard{
+            margin-top: 40px;
+            color: rgb(62, 12, 12);
+        }
+        .button{
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            margin-left: 900px;
+            margin-top: 30px;
+        }
+        .button1{
+            width: 220px;
+            height: 50px;
+            border-radius: 35px;
+            border-color:rgb(62, 12, 12) ;
+            margin-right:100px ;
+            position: relative;
+            z-index: 0;
+            background-color:white ;
+        }
+        .button2{
+            width: 110px;
+            height: 40px;
+            border-radius: 35px;
+            border-color:rgb(62, 12, 12) ;
+            margin-right:100px ;
+            position: absolute;
+            z-index: 1;
+            margin-left: 5px;
+            margin-top: 5px;
+            margin-left: 5px;
+            color: rgb(62, 12, 12);
+            background-color: rgb(255, 230, 0);
+            font-size: 16px;
+        }
+        .cards{
+            position: absolute;
+            z-index: 1;
+            color: rgb(62, 12, 12);
+            font-size:16px ;
+            margin-left: 140px;
+        }
+        .main{
+            height: 560px;
+            width: 1250px;
+            position: absolute;
+            z-index: 1;
+            margin-top: 90px;
+            margin-left: 90px;
+            margin-right: 50px;
+            margin-bottom: 70px;
+            display: flex;
+            gap: 106px;
+        }
+        .left{
+            height: 560px;
+            width: 750px;
+            position: absolute;
+            z-index: 2;
+            background-color: white;
+            border-radius: 30px;
+            border:2px solid #161313;
+        }
+        .leftsideheader{
+            display: flex;
+            flex-direction: row;
+            margin-left: 20px;
+            margin-top: 20px;
+        }
+        .leftleft{
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+        .allcat{
+            width: 160px;
+            height: 40px;
+            border-radius: 20px;
+            border-color:rgb(62, 12, 12) ;
+            background-color:white ;
+            font-size:14px ;
+        }
+        .littlebutton{
+            width: 25px;
+            height: 25px;
+            border-radius: 7px;
+            border-color:rgb(62, 12, 12) ;
+            background-color:white ;
+            margin-top: 7px;
+        }
+        .hide{
+            color: rgb(62, 12, 12);
+            font-size:16px ;
+            margin-top: 10px;
+        }
+        .leftright{
+            margin-left:250px ;
+        }
+        .shuffle{
+            width:140px;
+            height: 40px;
+            border-radius: 20px;
+            border-color:rgb(62, 12, 12) ;
+            background-color:white ;
+            font-size:14px ;
+            position: absolute;
+            z-index: 0;
+            margin-left: 10px;
+        }
+        .shuf{
+            position: relative;
+            z-index: 1;
+            margin-right: 70px;
+            padding-left:20px ;
+            padding-top: 12px;
+        }
+        .left{
+            position: relative;
+            z-index: 0;
+        }
+        .line{
+            height: 2px;
+            width: 750px;
+            background-color: #161313;
+            position: absolute;
+            z-index: 1;
+            margin-top: 20px;
+        }
+      .pinkmain{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 710px;
+        height: 300px;
+        background-color: rgb(249, 118, 210);
+        border-radius: 30px;
+        margin: 20px;
+        margin-top: 40px;
+        border: 2px solid #161313;
+        position: relative;
+      }
+      .web{
+        width: 130px;
+        height: 28px;
+        border:2px solid #161313 ;
+        border-radius: 11px;
+        background-color: white;
+        color: rgb(62, 12, 12);
+        margin-top: 20px;
+        font-size: 12px;
+      }
+      .h1{
+        color: rgb(62, 12, 12);
+        font-size: 40px;
+        top: 100px;
+        position: absolute;
+      }
+      .h4{
+         color: rgb(62, 12, 12);
+        font-size: 16px;
+        top: 160px;
+        position: absolute;
+      }
+   
+      .pinkbutton{
+        height: 10px;
+        width: 90px;
+        border-radius: 5px;
+        top: 260px;
+        position: absolute;
+      }
+      .san{
+        top: 239px;
+        position: absolute;
+        margin-left: 120px;
+      }
+      .buttonss{
+        top: 430px;
+        position: absolute;
+        margin-left: 230px;
+      }
+      .buttonss1{
+        width: 140px;
+        height: 40px;
+        border-radius: 35px;
+        border-color:rgb(62, 12, 12) ;
+        color: rgb(62, 12, 12);
+        background-color: rgb(255, 230, 0);
+        font-size: 16px;   
+        margin-right: 25px;
+      }
+      .buttonss2{
+        width: 160px;
+        height: 40px;
+        border-radius: 35px;
+        border-color:rgb(62, 12, 12) ;
+        color: rgb(62, 12, 12);
+        background-color: rgb(255, 255, 255);
+        font-size: 16px;   
+        margin-left: 15px; 
+      }
+      .line2{
+            height: 2px;
+            width: 750px;
+            background-color: #161313;
+            position: absolute;
+            z-index: 1;
+            margin-top: 60px;
+        }
+        .ensony{
+            margin-top: 92px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        .bn1{
+        width: 140px;
+        height: 40px;
+        border-radius: 35px;
+        border-color:rgb(62, 12, 12) ;
+        color: rgb(62, 12, 12);
+        background-color: rgb(255, 255, 255);
+        font-size: 16px; 
+        margin-right: 60px;   
+        }
+         .bn2{
+        width: 110px;
+        height: 40px;
+        border-radius: 35px;
+        border-color:rgb(62, 12, 12) ;
+        color: rgb(62, 12, 12);
+        background-color: rgb(255, 255, 255);
+        font-size: 16px; 
+        margin-left: 60px;   
+        }
+        .right{
+        width:350px;
+        height:520px;
+        background:white;
+        border-radius:30px;
+        border:2px solid #161313;
+        padding:20px;
+        }
+        .righttitle{
+        color:#3e0c0c;
+        font-size:22px;
+        margin-bottom:20px;
+        }
+        .statbox{
+        width:100%;
+        height:100px;
+        border:2px solid #161313;
+        border-radius:20px;
+        margin-bottom:15px;
+        display:flex;
+        justify-content:space-between;
+        overflow:hidden;
+        }
+        .stattext{
+         padding:20px;
+        }
+        .stattext p{
+         margin:0;
+        font-size:14px;
+        color:#3e0c0c;
+        }
+        .stattext h3{
+        margin-top:8px;
+        font-size:28px;
+        color:#3e0c0c;
+        }
+        .staticon{
+        width:80px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        } 
+        .blue{background:#9db4f0;}
+        .green{background:#4fd1c5;}
+        .pink{background:#f48fb1;}
+        .purple{background:#f3a0e6;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="leftheader">
+                <img class="img1" src="headericon.png">
+                <h2 class="flashcard"><b>Flashcard</b></h2>
+            </div>
+            <div class="button">
+                <button class="button1"></button>
+                <button class="button2"><b>Study Mode</b></button>
+                <p class="cards"><b>All Cards</b></p>
+            </div>
+        </div>
+        <div class="main">
+            <div class="left">
+                <div class="leftsideheader">
+                    <div class="leftleft">
+                        <button class="allcat"><b>All Categories</b></button>
+                        <button class="littlebutton"></button>
+                        <p class="hide"><b>Hide Mastered</b></p>
+                    </div>
+                    <div class="leftright">
+                        <button class="shuffle"><b>Shuffle</b></button>
+                        <img class="shuf" src="shuffle.png">
+                    </div>
+                </div>
+                <div class="line"></div>
+                <div class="pinkmain">
+                    <button class="web"><b>Web Development</b></button>
+                    <h1 class="h1">What does HTML stand for?</h1>
+                    <h4 class="h4">CLick to reveal answer</h4>
+                    <button class="pinkbutton"></button>
+                    <p class="san"><b>0/5</b></p>
+                </div>
+                <div class="buttonss">
+                    <button class="buttonss1"><b>I Know this</b></button>
+                     <button class="buttonss2"><b>Reset progress</b></button>
+                </div>
+                <div class="line2"></div>
+                <div class="ensony">
+                    <button class="bn1"><b>Previous</b></button>
+                    <p><b>Card 1 0f 40</b></p>
+                    <button class="bn2"><b>Next</b></button>
+                </div>
+            </div>
+            <div class="right">
+                <h2 class="righttitle"><b>Study Statistics</b></h2>
+                <div class="statbox">
+                    <div class="stattext"><p><b>Total Cards</b></p><h3><b>40</b></h3></div>
+                    <div class="staticon blue"></div>
+                </div>
+                <div class="statbox">
+                    <div class="stattext"><p><b>Mastered</b></p><h3><b>11</b></h3></div>
+                    <div class="staticon green"></div>
+                </div> 
+                <div class="statbox">
+                    <div class="stattext"><p><b>In Progress</b></p><h3><b>21</b></h3></div>
+                    <div class="staticon pink"></div>
+                </div>
+                <div class="statbox">
+                    <div class="stattext"><p><b>Not Started</b></p><h3><b>8</b></h3></div>
+                    <div class="staticon purple"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
